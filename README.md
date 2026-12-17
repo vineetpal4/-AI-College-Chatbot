@@ -66,3 +66,9 @@ B.Tech – Computer Science Engineering (Data Science & AI)
 GitHub: vineetpal4
 
 If you find this project helpful, feel free to star the repository.
+Screenshots
+Homepage Interface
+![SRMU AI Assistant Homepage](screenshots/homepage.png)
+
+Question-Answer Response
+![SRMU AI Assistant Chat Response](screenshots/chat_response.png)
